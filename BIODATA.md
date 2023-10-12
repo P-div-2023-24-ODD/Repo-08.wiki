@@ -4,8 +4,8 @@
 |NAME|L.prashant Naik|Shashank S Jorapur|MOHAMMED SAMI BURANAGOL|Srushti Shilli|LAXMI VEERANNA MADARAKHANDI|
 |ADDRESS|KLE TECH UNIVERSITY| KLE TECH UNIVERSITY |KLE TECH UNIVERSITY| KLE TECH UNIVERSITY |KLE TECH UNIVERSITY|
 |EMAIL|01fe23bee066@kletech.ac.in|01fe23bee067@kletech.ac.in|01fe23bee073@kletech.ac.in|01fe23bee071@kletech.ac.in|01fe23bee068@kletech.ac.in|
-|INTERSTS|Drawing|Filmatography,Hockey|Sports|Painting|NOTHING|
-|SPECIAL SKILLS|Reading Novels|Networking|Sports|Sketching|NOTHING|
+|INTERSTS|Drawing|Filmatography,Hockey|VOLLEYBALL|Painting|NOTHING|
+|SPECIAL SKILLS|Reading Novels|Networking|GAMING |Sketching|NOTHING|
 |GITHUB|Prashanth28022005|Shashank18032005|Sami0501|Srushti01032005|01fe23bee068@kletech.ac.in|
 
 
